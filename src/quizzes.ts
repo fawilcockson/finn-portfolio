@@ -18,5 +18,11 @@ export const quizzes: Quiz[] = [
     title: "Week 2",
     formUrl: "https://forms.gle/XNrzQbJJq4xpVVbdA",
     date: "26/11/2026",
+  },
+  {
+    week: 3,
+    title: "Week 3",
+    formUrl: "https://forms.gle/jzMxWvwjjbzY63Ni9",
+    date: "03/12/2026",
   }
 ];
