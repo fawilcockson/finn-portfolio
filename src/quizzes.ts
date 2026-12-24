@@ -24,5 +24,23 @@ export const quizzes: Quiz[] = [
     title: "Week 3",
     formUrl: "https://forms.gle/jzMxWvwjjbzY63Ni9",
     date: "03/12/2026",
+  },
+  {
+    week: 4,
+    title: "Week 4",
+    formUrl: "https://forms.gle/7hBkVnjP7PeAFL579",
+    date: "10/12/2026",
+  },
+  {
+    week: 5,
+    title: "Week 5",
+    formUrl: "https://forms.gle/tmKX7LVYijdtMXSc9",
+    date: "17/12/2026",
+  },
+  {
+    week: 6,
+    title: "Week 6",
+    formUrl: "https://forms.gle/QThmEdSpHUEmCsfC8",
+    date: "24/12/2026",
   }
 ];
